@@ -9,11 +9,11 @@ header{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:12px;
 .logo{width:54px;height:54px;border:2px solid #ffc400;border-radius:14px;display:grid;place-items:center;font-size:34px;font-weight:900;color:#ffc400;background:#071f4d}
 .name{font-size:28px;font-weight:900}.name b{color:#ffc400}.name small{display:block;font-size:11px;letter-spacing:5px;color:#b9c9e8}
 .dl{margin-left:auto;background:#ffc400;color:#111;text-decoration:none;font-weight:900;padding:14px 18px;border-radius:14px;font-size:17px;white-space:nowrap}
-main{max-width:980px;margin:auto;padding:34px 20px 60px;background:radial-gradient(circle at 85% 0,#123a7d,transparent 38%),linear-gradient(160deg,#08265a,#04122c)}
+main{max-width:980px;margin:auto;padding:34px 20px 60px;background:#061a3d}
 .badge{display:inline-block;border:1px solid #8a3550;background:#35162e;color:#ffb3c2;border-radius:999px;padding:11px 18px;font-weight:900;letter-spacing:2px;font-size:14px}
 h1{font-size:clamp(44px,9vw,86px);line-height:.98;font-weight:900;margin:26px 0 20px}h1 span{color:#ffc400}
 .sub{font-size:clamp(18px,3.4vw,25px);line-height:1.55;color:#c4d3f2}.sub b{color:#fff}
-.scene{margin:34px 0;border:5px solid #0b0f18;border-radius:28px;overflow:hidden;background:linear-gradient(#9fd0e8 0 34%,#7a9a4e 34% 48%,#d9b878 48%);min-height:340px;position:relative}
+.scene{margin:34px 0;border:0;border-radius:18px;overflow:hidden;background:transparent;min-height:340px;position:relative}
 .scene:before{content:"CRIC CAST";position:absolute;right:22px;top:70px;background:#111c;padding:16px 22px;font-weight:900;border-radius:8px}
 .strip{position:absolute;left:2%;right:2%;bottom:14px;display:flex;overflow:hidden;border-radius:10px;border:1px solid #ffe27a;font-weight:900;text-align:center;font-size:clamp(11px,2.4vw,18px)}
 .strip div{flex:1;padding:10px 6px;background:#071f4d}.strip .score{background:#37d5e8;color:#06203a;font-size:1.3em}.strip .need{color:#37d5e8}.strip .brand{color:#ffc400}
@@ -21,9 +21,9 @@ h1{font-size:clamp(44px,9vw,86px);line-height:.98;font-weight:900;margin:26px 0 
 h2{font-size:30px;margin-bottom:14px}h2 span{color:#ffc400}label{font-weight:800;display:block;margin:16px 0 8px}
 input{width:100%;padding:16px;border-radius:12px;border:2px solid #315da8;background:#04122c;color:#fff;font-size:17px}
 .designs{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
-.realstrip{width:100%;display:block;border-radius:10px}.design img{width:100%;display:block;border-radius:8px;margin-bottom:8px}.design{cursor:pointer;border:3px solid transparent;border-radius:14px;padding:16px 10px;text-align:center;font-weight:900}
+.realstrip{width:100%;display:block;border:0;border-radius:0;background:transparent}.design img{width:100%;display:block;border:0;border-radius:0;margin-bottom:8px;background:transparent}.design{cursor:pointer;border:3px solid transparent;border-radius:14px;padding:16px 10px;text-align:center;font-weight:900}
 .design.sel{border-color:#ffc400}
-.d1{background:linear-gradient(90deg,#071f4d,#7b2d8b)}.d2{background:linear-gradient(90deg,#14532d,#b8860b)}.d3{background:linear-gradient(90deg,#0b2a6b,#e8eefc);color:#0b2a6b}.d4{background:linear-gradient(90deg,#111,#b91c1c)}.d5{background:linear-gradient(90deg,#064e4a,#14b8a6)}.d6{background:linear-gradient(90deg,#2e1065,#d946ef)}
+.d1,.d2,.d3,.d4,.d5,.d6{background:#04122c;color:#fff}
 button{width:100%;margin-top:20px;background:#ffc400;color:#111;border:0;border-radius:14px;padding:17px;font-size:19px;font-weight:900;cursor:pointer}
 #out{display:none;margin-top:18px}.copy{display:flex;gap:10px}.copy button{width:auto;margin:0;padding:0 22px}
 .feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}.feat{background:#071f4d;border:1px solid #274b8d;border-radius:18px;padding:20px}.feat b{color:#ffc400;font-size:20px}.feat p{color:#c4d3f2;margin-top:8px;line-height:1.5}
@@ -31,7 +31,7 @@ button{width:100%;margin-top:20px;background:#ffc400;color:#111;border:0;border-
 footer{text-align:center;color:#93a9d4;padding:24px}footer a{color:#ffc400}
 #overlay{display:none}body.ov{background:transparent}body.ov header,body.ov main,body.ov footer{display:none}
 body.ov #overlay{display:block;position:fixed;left:1%;right:1%;bottom:18px}
-.scene{min-height:0;aspect-ratio:1100/535}.scene:before{display:none}.heroPhoto{width:100%;height:100%;display:block;object-fit:cover;object-position:top}.gallery{display:grid;grid-template-columns:1fr;gap:16px;margin:24px 0}.gallery img{width:100%;display:block;border-radius:18px;border:3px solid #0b0f18}.gallery h2{margin:6px 0 0}
+.scene{min-height:0;aspect-ratio:1100/535}.scene:before{display:none}.heroPhoto{width:100%;height:100%;display:block;object-fit:cover;object-position:top}.gallery{display:grid;grid-template-columns:1fr;gap:16px;margin:24px 0}.gallery img{width:100%;display:block;border-radius:18px;border:0;}.gallery h2{margin:6px 0 0}
 @media(max-width:560px){.name{font-size:21px}.dl{font-size:14px;padding:12px}.logo{width:46px;height:46px}}
 </style></head><body>
 <header><div class="logo">C</div><div class="name">CRIC <b>CAST</b><small>LIVE STUDIO</small></div>
@@ -40,7 +40,7 @@ body.ov #overlay{display:block;position:fixed;left:1%;right:1%;bottom:18px}
 <span class="badge">● FREE SCORE STRIP · APP KE 6 DESIGN</span>
 <h1>CRICKET SCORE<br>STRIP <span>LINK<br>GENERATOR</span></h1>
 <p class="sub">CricHeroes match ki link paste karo, apna strip design chuno aur <b>Generate Link</b> dabao. Jo overlay link mile, use copy karke <b>PRISM Live Studio ke Web Source</b> me paste kar do — live video ke upar professional scoreboard strip lagegi.</p>
-<div class="scene"><img id="heroPhoto" class="heroPhoto" alt="CRIC CAST live cricket match"><img id="heroStrip" class="realstrip" style="position:absolute;left:2%;right:2%;bottom:2.2%;width:96%" alt="CRIC CAST real strip"></div>
+<div class="scene"><img id="heroPhoto" class="heroPhoto" alt="CRIC CAST live cricket match"><img id="heroStrip" class="realstrip" style="position:absolute;left:0;right:0;bottom:0;width:100%" alt="CRIC CAST real strip"></div>
 <section class="card"><h2>Strip Link <span>Banao</span></h2>
 <label>1. CricHeroes match link paste karo</label>
 <input id="match" placeholder="https://chshare.link/scorecard/...">
