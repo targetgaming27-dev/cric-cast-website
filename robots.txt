@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://targetgaming27-dev.github.io/cric-cast-website/sitemap.xml
